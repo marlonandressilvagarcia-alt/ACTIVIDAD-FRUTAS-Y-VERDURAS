@@ -1,0 +1,26 @@
+.frutas {
+    border-bottom: 2px dotted orange;
+    
+}
+
+.verduras {
+    border-bottom: 2px solid green;
+}
+
+table {
+    width: 300px;
+    background-color: white;
+}
+
+td {
+    padding: 10px;
+    
+}
+
+.total {
+    background-color: gold;
+}
+
+body {
+    background-color: gray;
+}
